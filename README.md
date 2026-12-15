@@ -1,16 +1,15 @@
+
 <p align = center>
 
 <br>
+  
+ <img width="700" height="200" alt="div" src="https://github.com/user-attachments/assets/40bd87ec-38f3-47e5-baf2-48010d3a10f9"/>
 <table align="center" border="0" >
-  <tr>
-    <td align="center" colspan="2">
-      <img width="1200" height="200" alt="div" src="https://github.com/user-attachments/assets/71d0e1b8-3b2f-416e-b3f9-923db839ac48" /></td>
-  </tr>
   <tr>
     <td align="center" colspan="2"> <h2> 𝕴𝖙'𝖘 𝖏𝖚𝖘𝖙 𝖆 𝖈𝖎𝖌𝖆𝖗𝖊𝖙𝖙𝖊 𝖆𝖓𝖉 𝖎𝖙 𝖈𝖆𝖓𝖓𝖔𝖙 𝖇𝖊 𝖙𝖍𝖆𝖙 𝖇𝖆𝖉 </h2> </td>
   </tr>
   <tr>
-    <td align="center"> <img width="335" height="387" alt="knife" src="https://github.com/user-attachments/assets/58707f42-9275-465f-b782-83f4c6d8e2a2" />
+    <td align="center"> <img width="335" height="387" alt="knife" src="https://github.com/user-attachments/assets/bf062c37-4570-441f-b556-238c652baa51"  />
 </td>
     <td align="center">
       <details>
@@ -28,9 +27,6 @@
 </details>
     </td>
   </tr>
-  <tr>
-    <td align="center" colspan="2"> 
-      <img width="1200" height="200" alt="div" src="https://github.com/user-attachments/assets/e1a691f7-10a3-4069-a69e-4258a634fd72" />
- </td>
-  </tr>
 </table>
+
+<img width="1081" height="323" alt="image" src="https://github.com/user-attachments/assets/3fe1d351-732c-4fbe-96ca-00a9d59649e2" />
